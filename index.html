@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Unit 6 · Block 4 · Real Shopping Communication</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;margin:0;padding:20px;background:linear-gradient(135deg,#2f0f46,#6d28d9,#ec4899);color:#222}
+.wrap{max-width:1100px;margin:auto}
+.card{background:white;padding:20px;border-radius:18px;margin-bottom:15px}
+h2{color:#7c3aed}
+.eng{font-weight:bold;font-size:20px}
+.pron{font-style:italic;color:#666}
+button{margin-top:8px;padding:10px;border-radius:10px;border:none;font-weight:bold;cursor:pointer}
+.speak{background:#7c3aed;color:white}
+.option{display:block;width:100%;margin-top:6px;background:#eee}
+.input{width:100%;padding:10px;margin-top:8px;border-radius:10px;border:1px solid #ccc}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="card">
+<h2>🎯 Block 4 · Real situations (LEVEL UP)</h2>
+<p>Aquí ya no estudias… aquí ACTÚAS.</p>
+</div>
+
+<!-- ASKING FOR HELP -->
+
+<div class="card">
+<h2>1) Asking for help</h2>
+
+<div class="eng">Can you help me, please?</div>
+<div class="pron">can yu jelp mi pliiz</div>
+<button class="speak" onclick="speak(`Can you help me, please?`)">🔊 SPEAK</button>
+
+<div class="eng">Do you have this in another size?</div>
+<div class="pron">du yu jav dis in a-na-der saiz</div>
+<button class="speak" onclick="speak(`Do you have this in another size?`)">🔊 SPEAK</button>
+
+<div class="eng">Could you show me something cheaper?</div>
+<div class="pron">kud yu shou mi sam-thing CHII-per</div>
+<button class="speak" onclick="speak(`Could you show me something cheaper?`)">🔊 SPEAK</button>
+
+</div>
+
+<!-- RESPONSES -->
+
+<div class="card">
+<h2>2) Responding</h2>
+
+<div class="eng">Sure, no problem.</div>
+<div class="pron">shur no PRO-blem</div>
+<button class="speak" onclick="speak(`Sure, no problem.`)">🔊 SPEAK</button>
+
+<div class="eng">I’m sorry, we don’t have it.</div>
+<div class="pron">aim SO-ri wi dont jav it</div>
+<button class="speak" onclick="speak(`I'm sorry, we don't have it.`)">🔊 SPEAK</button>
+
+<div class="eng">Let me check for you.</div>
+<div class="pron">let mi chek for yu</div>
+<button class="speak" onclick="speak(`Let me check for you.`)">🔊 SPEAK</button>
+
+</div>
+
+<!-- COMPLAINTS -->
+
+<div class="card">
+<h2>3) Complaints</h2>
+
+<div class="eng">This is too small.</div>
+<div class="pron">dis iz tu smol</div>
+<button class="speak" onclick="speak(`This is too small.`)">🔊 SPEAK</button>
+
+<div class="eng">There is a problem with this.</div>
+<div class="pron">der iz a PRO-blem uiz dis</div>
+<button class="speak" onclick="speak(`There is a problem with this.`)">🔊 SPEAK</button>
+
+<div class="eng">It doesn’t work.</div>
+<div class="pron">it DAZ-ent uerk</div>
+<button class="speak" onclick="speak(`It doesn't work.`)">🔊 SPEAK</button>
+
+</div>
+
+<!-- REFUNDS -->
+
+<div class="card">
+<h2>4) Refunds & returns</h2>
+
+<div class="eng">I’d like a refund.</div>
+<div class="pron">aid laik a ri-fand</div>
+<button class="speak" onclick="speak(`I'd like a refund.`)">🔊 SPEAK</button>
+
+<div class="eng">Can I return this?</div>
+<div class="pron">can ai ri-turn dis</div>
+<button class="speak" onclick="speak(`Can I return this?`)">🔊 SPEAK</button>
+
+<div class="eng">Do you have the receipt?</div>
+<div class="pron">du yu jav de ri-siit</div>
+<button class="speak" onclick="speak(`Do you have the receipt?`)">🔊 SPEAK</button>
+
+</div>
+
+<!-- ROLE PLAY -->
+
+<div class="card">
+<h2>5) Role play</h2>
+
+<p><strong>Situación:</strong> quieres cambiar una camiseta.</p>
+
+<div class="eng">Customer: I bought this yesterday.</div>
+<div class="pron">ai bot dis YES-ter-dei</div>
+
+<div class="eng">Customer: It is too small.</div>
+
+<div class="eng">Shop assistant: Do you have the receipt?</div>
+
+<div class="eng">Customer: Yes, here it is.</div>
+
+<div class="eng">Shop assistant: We can exchange it.</div>
+
+<button class="speak" onclick="speak(`I bought this yesterday. It is too small.`)">🔊 PRACTICE</button>
+
+</div>
+
+<!-- FINAL CHALLENGE -->
+
+<div class="card">
+<h2>🏆 Final challenge</h2>
+
+<p>Escribe y habla:</p>
+
+<input class="input" id="f1" placeholder="I want to return this because...">
+<button class="speak" onclick="freeSpeak('f1')">🔊 SPEAK</button>
+
+<input class="input" id="f2" placeholder="This is too...">
+<button class="speak" onclick="freeSpeak('f2')">🔊 SPEAK</button>
+
+<input class="input" id="f3" placeholder="Can you help me with...">
+<button class="speak" onclick="freeSpeak('f3')">🔊 SPEAK</button>
+
+</div>
+
+</div>
+
+<script>
+function speak(text){
+let u=new SpeechSynthesisUtterance(text);
+u.lang="en-GB";
+speechSynthesis.speak(u);
+}
+
+function freeSpeak(id){
+let text=document.getElementById(id).value;
+if(text){speak(text);}
+}
+</script>
+
+</body>
+</html>
